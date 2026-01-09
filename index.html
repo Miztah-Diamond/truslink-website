@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrustLink Escrow Nigeria - Building Africa's Digital Trust Infrastructure</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary-green: #007F3D;
+            --light-green: #E8F5E9;
+            --dark-green: #005A2C;
+        }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #1A1A1A; }
+        nav { background: #fff; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.8rem; font-weight: bold; color: var(--primary-green); }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a { text-decoration: none; color: #1A1A1A; font-weight: 500; }
+        .cta-button { background: var(--primary-green); color: #fff; padding: 0.6rem 1.2rem; border-radius: 5px; text-decoration: none; }
+        .hero { background: linear-gradient(135deg, var(--primary-green), var(--dark-green)); color: #fff; padding: 120px 2rem 80px; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .button { padding: 1rem 2rem; border-radius: 5px; text-decoration: none; font-weight: 600; margin: 0.5rem; display: inline-block; }
+        .button-primary { background: #fff; color: var(--primary-green); }
+        .stats { background: #F5F5F5; padding: 4rem 2rem; }
+        .stats-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
+        .stat-item { background: #fff; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .stat-number { font-size: 2.5rem; font-weight: bold; color: var(--primary-green); }
+        .section { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem; }
+        .section-title { font-size: 2.5rem; text-align: center; margin-bottom: 1rem; color: var(--primary-green); }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .feature-card { background: #fff; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border-left: 4px solid var(--primary-green); }
+        .feature-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .investor-section { background: linear-gradient(135deg, #1a1a1a, #2d2d2d); color: #fff; padding: 5rem 2rem; text-align: center; }
+        .download-button { background: var(--primary-green); color: #fff; padding: 1.2rem 3rem; border: none; border-radius: 5px; font-size: 1.1rem; font-weight: 600; cursor: pointer; margin: 1rem; text-decoration: none; display: inline-block; }
+        .contact-form { max-width: 600px; margin: 0 auto; background: #fff; padding: 3rem; border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 0.8rem; border: 2px solid #ddd; border-radius: 5px; }
+        .submit-button { background: var(--primary-green); color: #fff; padding: 1rem; border: none; border-radius: 5px; font-size: 1.1rem; width: 100%; cursor: pointer; }
+        footer { background: #1a1a1a; color: #fff; padding: 3rem 2rem; text-align: center; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">🔒 TrustLink</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#investors">Investors</a></li>
+                <li><a href="#contact" class="cta-button">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Building Africa's Digital Trust Infrastructure</h1>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem;">Safe, secure escrow for every online transaction in Nigeria</p>
+        <a href="#contact" class="button button-primary">Start Using TrustLink</a>
+    </section>
+
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item"><div class="stat-number">₦10T+</div><p>Market Size</p></div>
+            <div class="stat-item"><div class="stat-number">33M+</div><p>Users</p></div>
+            <div class="stat-item"><div class="stat-number">1-2%</div><p>Low Fees</p></div>
+            <div class="stat-item"><div class="stat-number">48hrs</div><p>Disputes</p></div>
+        </div>
+    </section>
+
+    <section id="features" class="section">
+        <h2 class="section-title">Why Choose TrustLink</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>WhatsApp Integration</h3>
+                <p>Start escrow directly in WhatsApp</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✅</div>
+                <h3>KYC Verification</h3>
+                <p>Verified seller badges for trust</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast Disputes</h3>
+                <p>48-hour resolution guarantee</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="investors" class="investor-section">
+        <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Investment Opportunity</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 3rem;">Download our complete founder's playbook</p>
+        <a href="TrustLink_Founders_Playbook_2025.pdf" download class="download-button">📄 Download PDF Playbook</a>
+        <a href="TrustLink_Founders_Playbook_2025.md" download class="download-button">📝 Download Markdown</a>
+    </section>
+
+    <section id="contact" style="background: var(--light-green); padding: 5rem 2rem;">
+        <div class="contact-form">
+            <h2 style="text-align: center; color: var(--primary-green); margin-bottom: 2rem;">Get Started</h2>
+            <form>
+                <div class="form-group"><input type="text" placeholder="Full Name" required></div>
+                <div class="form-group"><input type="email" placeholder="Email" required></div>
+                <div class="form-group"><input type="tel" placeholder="Phone (+234)"></div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">I'm interested in...</option>
+                        <option>Using TrustLink</option>
+                        <option>Investment opportunity</option>
+                        <option>Partnership</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 TrustLink Escrow Nigeria. All rights reserved.</p>
+        <p>📧 hello@trustlink.ng | 📱 +234 800 TRUST LINK | 📍 Lagos, Nigeria</p>
+    </footer>
+</body>
+</html>
